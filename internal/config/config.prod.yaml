@@ -1,0 +1,9 @@
+server:
+  port: 8080
+  read_timeout: 30
+  write_timeout: 30
+  idle_timeout: 120
+
+geoip_db_path: "/app/data/GeoLite2-City.mmdb"
+log_level: "info"
+environment: "production"
